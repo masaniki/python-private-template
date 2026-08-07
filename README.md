@@ -10,36 +10,24 @@ Japanese document is [HERE](docs/README_JP.md).
 
 # Usage
 
-簡単な使用例を記述する。
+...
 
 # Detail
 
-詳細な仕様を記述する。
+...
 
-## Next To Do
+## Changes since the last version
 
 - [ ] to do things.
 
 ## Ideas
 
-次、実装する可能性があるideaを記述する。
+List the ideas that may be implemented.
+
+-  Idea A
+-  Idea B
+-  Idea C
 
 # Others
 
-## /docs
-documentを格納するdirecotry.
-
-## /src
-ここでmoduleを開発する。
-
-## testUnit
-単体testを行うdirectory。
-
-## testSystem
-結合testを行うdirectory。
-
-## sanbox.py
-pythonの挙動を確認する。
-
-
-
+Write other information.
